@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Inventory",
+  "description": "ระบบจัดการและบันทึกคลังพรรณไม้และข้อมูลสเปซิเมนด้วยดีไซน์ Natural Tones รองรับ CRUD เต็มรูปแบบ ค้นหา กรอง และ Local Storage",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
